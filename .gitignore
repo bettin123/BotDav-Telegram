@@ -1,0 +1,25 @@
+
+# Variables sensibles
+.env
+
+# Sesiones de Telegram
+*.session
+*.session-journal
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
